@@ -1,0 +1,12 @@
+description = "Stream Linux system audio from PipeWire to AirPlay 2 speakers (sender only)"
+
+[tools]
+"github:kushuh/airpipe" = "latest"
+
+[services.airpipe]
+command = "mise exec --no-deps -- airpipe run"
+state = "running"
+enabled = true
+
+[dotfiles]
+"~/.config/airpipe" = { source = "home/.config/airpipe", mode = "symlink-each" }

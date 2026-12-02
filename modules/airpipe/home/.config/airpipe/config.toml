@@ -1,0 +1,55 @@
+# airpipe settings. All keys are optional; the values shown are the defaults.
+# Per-speaker settings (volume levels, sync offsets, pairing keys) live in
+# devices.toml next to this file.
+# Command-line flags override this file. Docs: README.md, "Configuration".
+
+[output]
+# Speakers to play to, e.g. ["Bureau"], or ["Kitchen", "Living Room"] for a
+# synchronized group. `airpipe use <speaker>...` sets this for you; after
+# editing by hand, run `airpipe reload`.
+speakers = ["Q-Series Soundbar"]
+# PipeWire node name of the output.
+node_name = "airpipe"
+
+[audio]
+# Buffering vs. responsiveness. Audio is lossless at every setting.
+#   "low-latency"  ~0.5 s  snappy; best on wired or very clean Wi-Fi
+#   "balanced"     ~1 s    good for most Wi-Fi
+#   "robust"       ~2 s    no dropouts on busy or weak Wi-Fi
+# Video players compensate for the latency automatically.
+latency = "balanced"
+# Exact latency in milliseconds (1-10000); overrides `latency` when set.
+# Below ~250 sound may cut out unless your network is excellent, and some
+# speakers do not go that low.
+# latency_ms = 1500
+# Release speakers after this many seconds without audio, so other devices
+# (phones, other computers) can use them. 0 keeps them connected once sound
+# has played: no reconnection delay after a pause, but the speakers stay
+# awake, airpipe keeps streaming silence (Wi-Fi, a little battery), and
+# other devices have to take them over.
+idle_timeout_secs = 30
+
+[volume]
+# Follow the system volume of the AirPlay output (volume keys, desktop
+# slider, any mixer). The slider covers each speaker's whole range: 40% is
+# 40% of what the speaker can do. When false, each speaker plays at its fixed
+# default_volume from devices.toml.
+follow_system = true
+# Volume when airpipe starts:
+#   "device-default"  each speaker's default_volume (devices.toml): low for
+#                     powerful speakers, higher for quiet ones
+#   "last"            whatever the desktop remembered from last time
+start = "device-default"
+
+[network]
+# UDP ports speakers send clock-sync and retransmit requests to.
+# Keep them in sync with your firewall rules.
+timing_port = 6111
+control_port = 6112
+# Source name shown by speakers and their apps.
+client_name = "airpipe"
+
+[metadata]
+# Send now-playing info (title, artist, artwork, progress) and let speaker
+# buttons control the active media player (MPRIS).
+enabled = true
