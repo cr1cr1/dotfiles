@@ -1,0 +1,5 @@
+description = "Open Code Review"
+
+[tools]
+"bun" = "latest"
+"npm:@alibaba-group/open-code-review" = "latest"
