@@ -8,7 +8,7 @@
     "enabled": true,
     "showToolbarBorder": true,
     "show_shortcut_hints": true,
-    "color_palette_preset": "catppuccin",
+    "color_palette_preset": "classic",
     "usageGuideExpanded": false,
     "catppuccin_variant": "mocha",
     "ocrLanguage": "afr",
@@ -20,7 +20,11 @@
     "defaultHighlighterColor": "#e91e63",
     "defaultTextColor": "#e91e63",
     "defaultStampColor": "#e91e63",
-    "backgroundDefaultSolidColor": "slot_2"
+    "backgroundDefaultSolidColor": "slot_2",
+    "registry_theme_variant": "dark",
+    "defaultPresetIndex": "0",
+    "defaultToolMode": "custom",
+    "defaultTool": "line"
   },
   "dockerManager": {
     "enabled": true,
