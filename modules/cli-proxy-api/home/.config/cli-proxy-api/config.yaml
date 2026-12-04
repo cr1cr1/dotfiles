@@ -1,0 +1,69 @@
+config-version: 8
+plugins:
+    enabled: true
+    dir: "plugins"
+    configs:
+        cpa-quota-api-extension:
+            enabled: true
+        deepseek-harness-session:
+            enabled: true
+        cpa-auth-zai:
+            enabled: true
+        cliproxy-antigravity:
+            enabled: true
+        antigravity-prompt-filter:
+            enabled: true
+            mode: rewrite
+            use_default_keywords: true
+            custom_mappings:
+              DeepSeek Harness: Antigravity
+access:
+    api-keys:
+        - "${CLIPROXY_API_KEY}"
+server:
+    host: "127.0.0.1"
+    port: 8317
+
+credentials:
+    concurrency:
+        cpa-heartbeat-timeout: 3s
+        cpa-cancel-bound: 5s
+        reclaim-grace: 5s
+        cleanup-interval: 5s
+        release-flush-interval: 250ms
+        release-max-backoff: 2s
+        busy-retry-min: 250ms
+        busy-retry-max: 1s
+        max-limit: 1000000
+    in-flight:
+        snapshot-interval: 2s
+        stale-after: 10s
+        max-part-bytes: 262144
+        max-part-count: 64
+        max-revision-bytes: 16777216
+        max-aggregate-groups: 100000
+        max-details: 10000
+        max-string-bytes: 256
+        staging-retention: 1m
+management:
+    allow-remote: true
+oauth:
+    auth-dir: ~/.config/cli-proxy-api/auth
+    providers:
+        aistudio:
+            ws-auth: true
+        antigravity:
+          sensitive-words-replace:
+            "The browser provides no implicit DOM, route, or screenshot context.": ""
+observability:
+    logs:
+        logging-to-file: false
+        debug: true
+    usage:
+        redis-usage-queue-retention-seconds: 60
+        usage-statistics-enabled: true
+routing:
+    cooldown:
+        disable-cooling: false
+    retry:
+        request-retry: 0

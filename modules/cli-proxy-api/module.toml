@@ -1,0 +1,15 @@
+description = "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service"
+
+[tools]
+"agy" = "latest"
+"github:router-for-me/CLIProxyAPI" = "latest"
+
+[services.cli-proxy-api]
+environment = { MANAGEMENT_PASSWORD = "${CLIPROXY_API_KEY}", HOME = "~/.config/cli-proxy-api", TZ = "Europe/Bucharest" }
+command = "mise exec --no-deps -- cli-proxy-api"
+state = "running"
+enabled = true
+
+[dotfiles]
+"~/.config/cli-proxy-api/plugins" = { source = "home/.config/cli-proxy-api/plugins", mode = "symlink" }
+"~/.config/cli-proxy-api/config.yaml" = { source = "home/.config/cli-proxy-api/config.yaml", mode = "symlink" }
