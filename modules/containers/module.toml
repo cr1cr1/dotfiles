@@ -8,8 +8,14 @@ present = [
   "lazydocker", # A simple terminal UI for docker and docker-compose, written in Go with the gocui library
   "skopeo", # A command line utility for various operations on container images and image repositories.
   "podman", # Tool and library for running OCI-based containers in pods
+  "podman-compose", # a script to run docker-compose.yml using podman
   "aur/podman-tui-bin", # Podman Terminal UI
 ]
+
+[tools]
+"github:spar/dpad" = "latest" # https://github.com/spar/dpad/releases
+
+[services."podman.socket"]
 
 [dotfiles]
 "~/.config/containers/docker-compose.yaml" = { source = "home/.config/containers/docker-compose.yaml", mode = "symlink" }
