@@ -90,6 +90,10 @@ binds {
         spawn "dolphin";
     }
 
+    Mod+Shift+E hotkey-overlay-title="Dux File Explorer" repeat=false {
+        spawn "dfiles";
+    }
+
     Alt+F2 hotkey-overlay-title="KDE Launcher" repeat=false {
         spawn "krunner";
     }
