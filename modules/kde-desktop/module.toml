@@ -8,7 +8,6 @@ present = [
   "kde-gtk-config", # Syncs KDE settings to GTK applications
   "kdeplasma-addons", # All kind of addons to improve your Plasma
   "aur/plasma6-applets-panel-colorizer", # Latte-Dock and WM status bar customization features for the default Plasma panels
-  "gnome-settings-daemon", # GNOME Settings Daemon
   "gsettings-qt5", # Library to access GSettings from Qt5
   "gsettings-qt6", # Library to access GSettings from Qt6
   "krfb", # Desktop Sharing
