@@ -18,8 +18,8 @@ plugins:
         name: Antigravity CLI Provider
         description: Adds Google Antigravity support to CLIProxyAPI via the official agy CLI, with streaming, vision, tools, and multi-turn sessions.
         author: adeebahmad01
-        version: 0.11.0
-        release-tag: v0.11.0
+        version: 0.12.0
+        release-tag: v0.12.0
         repository: https://github.com/adeebahmad01/cliproxy-antigravity
         homepage: https://github.com/adeebahmad01/cliproxy-antigravity
         license: MIT
