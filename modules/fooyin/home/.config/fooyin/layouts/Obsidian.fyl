@@ -3,7 +3,7 @@
     "Options": {
         "ApplyWindowSize": true
     },
-    "ToolbarState": "AAAA/wAAAAH9AAAAAAAABUYAAAZrAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAIAAAAWAE0AZQBuAHUAVABvAG8AbABiAGEAcgAAAAAA/////wAAAAAAAAAAAAAAZgBGAG8AbwB5AGkAbgAuAFQAbwBvAGwAYgBhAHIALgA3ADUAOQBkADkANgBiADkALQA5ADcAYQBjAC0ANABiAGEANAAtADgAYgAyAGIALQBhADMAYQAwADEAMwAyAGEAYwBlADQAMwEAAAAA/////wAAAAAAAAAA",
+    "ToolbarState": "AAAA/wAAAAH9AAAAAAAABUYAAAZ6AAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAIAAAAWAE0AZQBuAHUAVABvAG8AbABiAGEAcgAAAAAA/////wAAAAAAAAAAAAAAZgBGAG8AbwB5AGkAbgAuAFQAbwBvAGwAYgBhAHIALgA3ADUAOQBkADkANgBiADkALQA5ADcAYQBjAC0ANABiAGEANAAtADgAYgAyAGIALQBhADMAYQAwADEAMwAyAGEAYwBlADQAMwEAAAAA/////wAAAAAAAAAA",
     "Toolbars": [
         {
             "Area": 4,
@@ -50,6 +50,7 @@
                                 {
                                     "PlaylistTabs": {
                                         "CloseOnMiddleClick": false,
+                                        "DoubleClickAction": 1,
                                         "ExpandTabs": false,
                                         "ShowAddButton": false,
                                         "ShowClearButton": false,
@@ -113,6 +114,10 @@
                                                     "FadeCoverChanges": false,
                                                     "FadeDurationMs": 1000,
                                                     "MiddleClickAction": 3,
+                                                    "SpinDisc": true,
+                                                    "SpinRampDurationMs": 1000,
+                                                    "SpinSpeedRpm": 6,
+                                                    "Style": 0,
                                                     "TrackPreference": 0
                                                 }
                                             },
@@ -203,12 +208,15 @@
                                             "BackgroundScaling": 0,
                                             "BackgroundTrackPreference": 0
                                         },
+                                        "ClearWhenPaused": false,
                                         "CurveDurationMs": 300,
                                         "DownmixMode": 1,
                                         "ShowZeroLine": true,
                                         "UpdateFps": 30,
                                         "UseCustomColours": true,
-                                        "WaveformColour": "#ffffaa00",
+                                        "WaveformColour": {
+                                            "colour": "#ffffaa00"
+                                        },
                                         "ZoomPercent": 200
                                     }
                                 },
