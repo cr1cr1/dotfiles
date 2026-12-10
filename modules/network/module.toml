@@ -10,7 +10,7 @@ present = [
   "curl", # command line tool and library for transferring data with URLs
   "inetutils", # A collection of common network programs
   "net-tools", # Configuration tools for Linux networking
-  "dnsutils", # A complete, highly portable implementation of the DNS protocol
+  "bind", # A complete, highly portable implementation of the DNS protocol
   "mtr", # Combines the functionality of traceroute and ping into one tool (CLI version)
   "trippy", # A network diagnostic tool
   "gping", # Ping, but with a graph

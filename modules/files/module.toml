@@ -12,10 +12,10 @@ present = [
   "lsof", # Lists open files for running Unix processes
   "tree", # A directory listing program displaying a depth indented list of files
   "lnav", # A curses-based tool for viewing and analyzing log files
-  "xorriso", # frontend for libraries libburn and libisofs
+  "libisoburn", # Frontend for libraries libburn & libisofs
   "zip", # Compressor/archiver for creating and modifying zipfiles
   "aur/fswatch", # A cross-platform file change monitor with multiple backends
-  "p7zip", # Command-line file archiver with high compression ratio
+  "7zip", # Command-line file archiver with high compression ratio
   "pigz", # Parallel implementation of the gzip file compressor
   "sshfs", # FUSE client based on the SSH File Transfer Protocol
   "caligula", # A user-friendly, lightweight TUI for disk imaging
