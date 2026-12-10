@@ -1,4 +1,5 @@
 description = "environment.d drop-ins for GPU, HDR, gaming and toolkit variables"
+
 [dotfiles]
 "~/.config/environment.d/" = { source = "home/.config/environment.d/", mode = "symlink-each" }
 
