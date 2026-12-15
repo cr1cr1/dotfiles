@@ -39,7 +39,8 @@
     "dynamicWidth": false,
     "pillDisplayMode": "full",
     "agendaPastDays": 1,
-    "lookAheadDays": 1
+    "lookAheadDays": 1,
+    "barContentWidth": 260
   },
   "screenCaptureToolbar": {
     "enabled": true

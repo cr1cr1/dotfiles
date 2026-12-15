@@ -436,7 +436,7 @@
   "enableRippleEffects": true,
   "springBounce": 0,
   "notificationCompactMode": true,
-  "displayShowDisconnected": false,
+  "displayShowDisconnected": true,
   "dashOptions": {
     "calendar": {
       "weekends": true
