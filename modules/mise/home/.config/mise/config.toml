@@ -68,9 +68,6 @@ usage = "latest"
 ## https://github.com/F1bonacc1/process-compose/releases
 "github:F1bonacc1/process-compose" = "latest"
 
-## https://www.npmjs.com/package/@deepseek-ai/dsh?activeTab=versions
-#"npm:@deepseek-ai/dsh" = "next"
-
 ## https://www.npmjs.com/package/@nanonets/graft?activeTab=versions
 #"npm:@nanonets/graft" = "latest"
 
@@ -81,7 +78,7 @@ usage = "latest"
 "github:dgunzy/flux9s" = "latest"
 
 ## github.com/herald-email/herald-mail-app
-"github:herald-email/herald-mail-app" = "v0.8.0-beta.1"
+"github:herald-email/herald-mail-app" = "beta-latest"
 
 ## https://github.com/tresortui/tresor/releases
 "github:tresortui/tresor" = "latest"
