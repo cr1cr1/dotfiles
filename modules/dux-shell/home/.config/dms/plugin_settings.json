@@ -40,12 +40,32 @@
     "pillDisplayMode": "full",
     "agendaPastDays": 1,
     "lookAheadDays": 1,
-    "barContentWidth": 260
+    "barContentWidth": 260,
+    "nowWindowMinutes": 5
   },
   "screenCaptureToolbar": {
     "enabled": true
   },
   "dmsScreenshot": {
     "enabled": true
+  },
+  "dcalUpcoming": {
+    "enabled": true
+  },
+  "displayManager": {
+    "enabled": true,
+    "dataVersion": 2,
+    "ddcMap": {
+      "DP-6": {
+        "bus": 11,
+        "model": "LG ULTRAGEAR+",
+        "serial": "509NTJJM3996"
+      },
+      "HDMI-A-2": {
+        "bus": -1,
+        "model": "VX2478-2",
+        "serial": "UYL203620714"
+      }
+    }
   }
 }

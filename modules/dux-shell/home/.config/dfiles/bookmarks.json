@@ -1,0 +1,50 @@
+{
+ "version": 2,
+ "bookmarks": [
+  {
+   "path": "recent:///",
+   "label": "recent",
+   "icon": ""
+  },
+  {
+   "path": "/home/cri",
+   "label": "cri",
+   "icon": ""
+  },
+  {
+   "path": "/home/cri/Desktop",
+   "label": "Desktop",
+   "icon": ""
+  },
+  {
+   "path": "/home/cri/Downloads",
+   "label": "Downloads",
+   "icon": ""
+  },
+  {
+   "path": "/home/cri/Pictures",
+   "label": "Pictures",
+   "icon": ""
+  },
+  {
+   "path": "trash:///",
+   "label": "trash",
+   "icon": ""
+  },
+  {
+   "path": "/mnt/synology/shared",
+   "label": "shared",
+   "icon": ""
+  },
+  {
+   "path": "/mnt/synology/syn02",
+   "label": "syn02",
+   "icon": ""
+  },
+  {
+   "path": "/home/cri/work/DSNC",
+   "label": "DSNC",
+   "icon": ""
+  }
+ ]
+}

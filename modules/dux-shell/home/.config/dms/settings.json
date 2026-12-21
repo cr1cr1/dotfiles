@@ -113,7 +113,7 @@
   ],
   "appIdSubstitutions": [],
   "spotlightSectionViewModes": {
-    "apps": "grid"
+    "apps": "icons"
   },
   "dankLauncherV2BorderEnabled": true,
   "dankLauncherV2BorderThickness": 1,
@@ -161,7 +161,6 @@
     "logout",
     "poweroff",
     "lock",
-    "restart",
     "suspend"
   ],
   "powerMenuGridLayout": true,
@@ -232,6 +231,10 @@
         {
           "id": "quickCapture",
           "enabled": true
+        },
+        {
+          "id": "displayManager",
+          "enabled": true
         }
       ],
       "rightWidgets": [
@@ -240,18 +243,46 @@
           "enabled": true
         },
         {
-          "id": "diskUsage",
+          "id": "sysmon",
           "enabled": true,
-          "mountPath": "/"
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "disk",
+              "vals": [
+                "space"
+              ],
+              "mount": "/"
+            }
+          ],
+          "label": "both"
         },
         {
-          "id": "cpuTemp",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "temp"
+              ]
+            }
+          ]
         },
         {
-          "id": "network_speed_monitor",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "net",
+              "vals": [
+                "down",
+                "up"
+              ]
+            }
+          ]
         },
         {
           "id": "battery",
@@ -335,7 +366,7 @@
       "trigger": "qrg"
     }
   },
-  "configVersion": 42,
+  "configVersion": 52,
   "radiusStrength": 31,
   "blurBorderEnabled": true,
   "dockConfigs": [
@@ -356,6 +387,7 @@
       "spacing": 6,
       "itemSpacing": 8,
       "margin": 4,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
@@ -363,10 +395,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": true,
       "groupByApp": true,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -431,7 +465,6 @@
   "dmsWindowsFloatingSeeded": [
     "niri"
   ],
-  "animationDuration": 140,
   "motionEffect": 1,
   "enableRippleEffects": true,
   "springBounce": 0,
@@ -441,5 +474,11 @@
     "calendar": {
       "weekends": true
     }
-  }
+  },
+  "motionDuration": 0,
+  "controlCenterColumns": 8,
+  "systemTrayIconTintMode": "none",
+  "acPostLockMonitorTimeout": 15,
+  "powerMenuDefaultAction": "poweroff",
+  "powerMenuFirmwareSetup": true
 }

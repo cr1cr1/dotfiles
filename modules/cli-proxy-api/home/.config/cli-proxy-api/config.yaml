@@ -14,29 +14,32 @@ plugins:
       enabled: true
       mode: "acp"
       store:
-        id: cliproxy-antigravity
-        name: Antigravity CLI Provider
-        description: Adds Google Antigravity support to CLIProxyAPI via the official agy CLI, with streaming, vision, tools, and multi-turn sessions.
-        author: adeebahmad01
-        version: 0.17.0
-        release-tag: v0.17.0
-        repository: https://github.com/adeebahmad01/cliproxy-antigravity
-        homepage: https://github.com/adeebahmad01/cliproxy-antigravity
-        license: MIT
-        tags:
-          - provider
-          - antigravity
-          - agy
-          - gemini
-          - claude
+        author: "adeebahmad01"
+        description: "Adds Google Antigravity support to CLIProxyAPI via the official agy CLI, with streaming, vision, tools, and multi-turn sessions."
+        homepage: "https://github.com/adeebahmad01/cliproxy-antigravity"
+        id: "cliproxy-antigravity"
+        install:
+          type: "github-release"
+        license: "MIT"
         locales:
           zh-CN:
-            description: 通过官方 agy CLI 为 CLIProxyAPI 添加 Google Antigravity 支持，具备流式输出、视觉理解、工具调用及多轮会话能力。
-        source-id: official
-        source-name: Official
-        source-url: https://raw.githubusercontent.com/router-for-me/CLIProxyAPI-Plugins-Store/main/registry.json
-        install:
-          type: github-release
+            description: "通过官方 agy CLI 为 CLIProxyAPI 添加 Google Antigravity 支持，具备流式输出、视觉理解、工具调用及多轮会话能力。"
+        name: "Antigravity CLI Provider"
+        release-tag: "v0.17.0"
+        repository: "https://github.com/adeebahmad01/cliproxy-antigravity"
+        source-id: "official"
+        source-name: "Official"
+        source-url: "https://raw.githubusercontent.com/router-for-me/CLIProxyAPI-Plugins-Store/main/registry.json"
+        tags:
+          - "provider"
+          - "antigravity"
+          - "agy"
+          - "gemini"
+          - "claude"
+        version: "0.17.0"
+      acp_repair_jsx_spaces: true
+      acp_reference_repeated_results: true
+      acp_hybrid_staging: true
     cpa-auth-zai:
       enabled: true
     deepseek-harness-session:

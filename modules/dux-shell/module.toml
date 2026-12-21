@@ -21,4 +21,6 @@ post = [
 ]
 
 [dotfiles]
+"~/.config/dankcal" = { source = "home/.config/dankcal", mode = "symlink-each" }
+"~/.config/dfiles" = { source = "home/.config/dfiles", mode = "symlink-each" }
 "~/.config/dms" = { source = "home/.config/dms", mode = "symlink-each" }
