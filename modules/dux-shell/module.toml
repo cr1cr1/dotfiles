@@ -18,6 +18,7 @@ post = [
     "dms plugins install dankKDEConnect || dms plugins update dankKDEConnect",
     "dms plugins install quickCapture || dms plugins update quickCapture",
     "dms plugins install dankCalendarAgenda || dms plugins update dankCalendarAgenda",
+    "dms plugins install displayManager || dms plugins update displayManager",
 ]
 
 [dotfiles]
