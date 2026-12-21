@@ -24,3 +24,5 @@ post = [
 "~/.config/dankcal" = { source = "home/.config/dankcal", mode = "symlink-each" }
 "~/.config/dfiles" = { source = "home/.config/dfiles", mode = "symlink-each" }
 "~/.config/dms" = { source = "home/.config/dms", mode = "symlink-each" }
+"~/.config/systemd/user/dms.service.d/override.conf" = { source = "home/.config/systemd/user/dms.service.d/override.conf", mode = "symlink" }
+"~/.config/systemd/user/niri.service.d/dms.conf" = { source = "home/.config/systemd/user/niri.service.d/dms.conf", mode = "symlink" }
