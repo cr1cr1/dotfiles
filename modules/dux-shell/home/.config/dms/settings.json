@@ -480,5 +480,7 @@
   "systemTrayIconTintMode": "none",
   "acPostLockMonitorTimeout": 15,
   "powerMenuDefaultAction": "poweroff",
-  "powerMenuFirmwareSetup": true
+  "powerMenuFirmwareSetup": true,
+  "iconThemeDark": "System Default",
+  "iconFinishStrength": -1
 }
