@@ -21,9 +21,6 @@ plugins:
         install:
           type: "github-release"
         license: "MIT"
-        locales:
-          zh-CN:
-            description: "通过官方 agy CLI 为 CLIProxyAPI 添加 Google Antigravity 支持，具备流式输出、视觉理解、工具调用及多轮会话能力。"
         name: "Antigravity CLI Provider"
         release-tag: "v0.17.0"
         repository: "https://github.com/adeebahmad01/cliproxy-antigravity"
@@ -42,6 +39,32 @@ plugins:
       acp_hybrid_staging: true
     cpa-auth-zai:
       enabled: true
+      store:
+        id: cpa-auth-zai
+        name: z.ai GLM Coding Plan
+        description: Adds z.ai GLM Coding Plan browser sign-in, model discovery, Chat Completions, Responses, Anthropic Messages, quota monitoring, and usage history.
+        author: cr1cr1
+        version: 0.5.1
+        release-tag: v0.5.1
+        repository: https://github.com/cr1cr1/cpa-auth-zai
+        logo: https://raw.githubusercontent.com/cr1cr1/cpa-auth-zai/refs/heads/main/zai.svg
+        homepage: https://github.com/cr1cr1/cpa-auth-zai
+        license: MIT
+        tags:
+          - Provider
+          - Auth
+          - OAuth
+          - z.ai
+          - GLM
+          - Executor
+          - Quota
+          - Usage
+          - Streaming
+        source-id: official
+        source-name: Official
+        source-url: https://raw.githubusercontent.com/router-for-me/CLIProxyAPI-Plugins-Store/main/registry.json
+        install:
+          type: github-release
     deepseek-harness-session:
       enabled: true
 server:
