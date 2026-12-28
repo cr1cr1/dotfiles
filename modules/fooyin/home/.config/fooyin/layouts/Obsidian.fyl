@@ -113,6 +113,7 @@
                                                     "DoubleClickAction": 1,
                                                     "FadeCoverChanges": false,
                                                     "FadeDurationMs": 1000,
+                                                    "GlossIntensity": 100,
                                                     "MiddleClickAction": 3,
                                                     "SpinDisc": true,
                                                     "SpinRampDurationMs": 1000,

@@ -194,7 +194,6 @@
   "git.postCommitCommand": "sync",
   "scm.alwaysShowRepositories": true,
   "scm.alwaysShowActions": true,
-  "scm.defaultViewMode": "tree",
   "tooltitude.shadowInspectionEnabled": true,
   "go.lintTool": "golangci-lint",
   "go.lintFlags": [
@@ -534,4 +533,6 @@
   "diffEditor.wordWrap": "off",
   "editor.guides.bracketPairs": false,
   "kilo-code.new.agentWorkStyle": "unset",
+  "scm.providerCountBadge": "auto",
+  "scm.defaultViewMode": "tree",
 }
