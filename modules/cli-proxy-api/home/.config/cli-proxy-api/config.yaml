@@ -10,6 +10,10 @@ plugins:
       custom_mappings:
         DeepSeek Harness: Antigravity
     cliproxy-antigravity:
+      acp_hybrid_staging: true
+      acp_reference_repeated_results: true
+      acp_repair_jsx_spaces: true
+      acp_session_index_file: "~/.config/cli-proxy-api/cpa-agy-acp-session.json"
       dangerously_skip_permissions: false
       enabled: true
       mode: "acp"
@@ -22,7 +26,7 @@ plugins:
           type: "github-release"
         license: "MIT"
         name: "Antigravity CLI Provider"
-        release-tag: "v0.17.0"
+        release-tag: "v0.18.0"
         repository: "https://github.com/adeebahmad01/cliproxy-antigravity"
         source-id: "official"
         source-name: "Official"
@@ -33,10 +37,7 @@ plugins:
           - "agy"
           - "gemini"
           - "claude"
-        version: "0.17.0"
-      acp_repair_jsx_spaces: true
-      acp_reference_repeated_results: true
-      acp_hybrid_staging: true
+        version: "0.18.0"
     cpa-auth-zai:
       enabled: true
       store:
