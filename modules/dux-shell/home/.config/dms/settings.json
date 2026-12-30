@@ -144,7 +144,7 @@
   "useSystemSoundTheme": true,
   "soundNewNotification": false,
   "acMonitorTimeout": 300,
-  "acLockTimeout": 300,
+  "acLockTimeout": 0,
   "batteryNotifyLow": true,
   "matugenTemplateAlacritty": false,
   "matugenTemplateNeovim": true,
@@ -482,5 +482,6 @@
   "powerMenuDefaultAction": "poweroff",
   "powerMenuFirmwareSetup": true,
   "iconThemeDark": "System Default",
-  "iconFinishStrength": -1
+  "iconFinishStrength": -1,
+  "lockScreenPowerOffMonitorsOnLock": true
 }
