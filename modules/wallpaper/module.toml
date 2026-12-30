@@ -1,3 +1,4 @@
 description = "Wallpaper image collection symlinked into ~/Pictures"
+
 [dotfiles]
 "~/Pictures" = { source = "home/Pictures", mode = "symlink-each" }
