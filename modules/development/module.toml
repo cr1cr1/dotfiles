@@ -3,6 +3,7 @@ description = "Developer toolchains and runtimes (Go, Python, SQL clients, diff 
 present = [
   "worktrunk", # CLI for Git worktree management, designed for parallel AI agent workflows
   "difftastic", # An experimental diff tool that compares files based on their syntax
+  "aur/diffbandit-bin", # Interactive terminal diff, 3-way merge, and Git/Jujutsu/Mercurial workbench
   "go", # Core compiler tools for the Go programming language
   "python-pip", # The PyPA recommended tool for installing Python packages
   "kondo", # Save disk space by cleaning non-essential files from software projects
